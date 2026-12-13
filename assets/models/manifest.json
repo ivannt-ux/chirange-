@@ -1,0 +1,456 @@
+{
+ "car_compact": {
+  "file": "car_compact.glb",
+  "tris": 2177,
+  "size": [
+   1.596,
+   1.27,
+   3.172
+  ],
+  "min": [
+   -0.701,
+   -0.006,
+   5.413
+  ],
+  "bytes": 206620,
+  "rotY": 0,
+  "length": 3.26,
+  "paint": "^Body$",
+  "glass": "glass",
+  "pack": true
+ },
+ "car_coupe": {
+  "file": "car_coupe.glb",
+  "tris": 2103,
+  "size": [
+   1.873,
+   1.249,
+   4.23
+  ],
+  "min": [
+   -0.971,
+   -0.002,
+   -8.5
+  ],
+  "bytes": 199416,
+  "rotY": 0,
+  "length": 4.24,
+  "paint": "^Body$",
+  "glass": "glass",
+  "pack": true
+ },
+ "car_hatchback": {
+  "file": "car_hatchback.glb",
+  "tris": 2171,
+  "size": [
+   1.723,
+   1.313,
+   3.925
+  ],
+  "min": [
+   -0.917,
+   0.004,
+   -8.666
+  ],
+  "bytes": 208524,
+  "rotY": 0,
+  "length": 3.96,
+  "paint": "^Body$",
+  "glass": "glass",
+  "pack": true
+ },
+ "car_minivan": {
+  "file": "car_minivan.glb",
+  "tris": 2158,
+  "size": [
+   1.858,
+   1.741,
+   4.549
+  ],
+  "min": [
+   -0.992,
+   -0.005,
+   -8.922
+  ],
+  "bytes": 194812,
+  "rotY": 0,
+  "length": 4.61,
+  "paint": "^Body$",
+  "glass": "glass",
+  "pack": true
+ },
+ "car_offroad": {
+  "file": "car_offroad.glb",
+  "tris": 1904,
+  "size": [
+   1.946,
+   1.568,
+   3.913
+  ],
+  "min": [
+   -1,
+   0,
+   -8.372
+  ],
+  "bytes": 180236,
+  "rotY": 0,
+  "length": 3.94,
+  "paint": "^Body$",
+  "glass": "glass",
+  "pack": true
+ },
+ "car_pickup": {
+  "file": "car_pickup.glb",
+  "tris": 2240,
+  "size": [
+   2.053,
+   1.681,
+   5.146
+  ],
+  "min": [
+   -1.026,
+   0,
+   -9.097
+  ],
+  "bytes": 210188,
+  "rotY": 0,
+  "length": 5.18,
+  "paint": "^Body$",
+  "glass": "glass",
+  "pack": true
+ },
+ "car_sedan": {
+  "file": "car_sedan.glb",
+  "tris": 2566,
+  "size": [
+   1.92,
+   1.31,
+   4.333
+  ],
+  "min": [
+   -0.958,
+   0.003,
+   -8.856
+  ],
+  "bytes": 237448,
+  "rotY": 0,
+  "length": 4.36,
+  "paint": "^Body$",
+  "glass": "glass",
+  "pack": true
+ },
+ "car_sport": {
+  "file": "car_sport.glb",
+  "tris": 3081,
+  "size": [
+   1.737,
+   1.04,
+   3.886
+  ],
+  "min": [
+   -0.85,
+   -0.002,
+   -8.708
+  ],
+  "bytes": 240348,
+  "rotY": 0,
+  "length": 3.91,
+  "paint": "^Body$",
+  "glass": "glass",
+  "pack": true
+ },
+ "car_suv": {
+  "file": "car_suv.glb",
+  "tris": 2435,
+  "size": [
+   2.053,
+   1.733,
+   4.61
+  ],
+  "min": [
+   -1.058,
+   -0.002,
+   -8.498
+  ],
+  "bytes": 215968,
+  "rotY": 0,
+  "length": 4.61,
+  "paint": "^Body$",
+  "glass": "glass",
+  "pack": true
+ },
+ "car_wagon": {
+  "file": "car_wagon.glb",
+  "tris": 2346,
+  "size": [
+   1.933,
+   1.38,
+   4.364
+  ],
+  "min": [
+   -1.085,
+   0.004,
+   -8.579
+  ],
+  "bytes": 213160,
+  "rotY": 0,
+  "length": 4.38,
+  "paint": "^Body$",
+  "glass": "glass",
+  "pack": true
+ },
+ "car_nissanz": {
+  "file": "car_nissanz.glb",
+  "tris": 51162,
+  "size": [
+   1.186,
+   0.794,
+   2.794
+  ],
+  "min": [
+   -0.593,
+   0,
+   -1.398
+  ],
+  "bytes": 2214488,
+  "rotY": 0,
+  "length": 4.1,
+  "paint": null
+ },
+ "car_motorhome": {
+  "file": "car_motorhome.glb",
+  "tris": 24995,
+  "size": [
+   3.199,
+   3.179,
+   9.288
+  ],
+  "min": [
+   -1.6,
+   0,
+   -4.644
+  ],
+  "bytes": 1017672,
+  "rotY": 0,
+  "length": 7.2,
+  "paint": null
+ },
+ "car_mclaren": {
+  "file": "car_mclaren.glb",
+  "tris": 39996,
+  "size": [
+   2.404,
+   1.355,
+   5.379
+  ],
+  "min": [
+   -1.202,
+   0,
+   -2.689
+  ],
+  "bytes": 1583332,
+  "rotY": 0,
+  "length": 4.3,
+  "paint": null,
+  "rearSign": -1
+ },
+ "bus": {
+  "file": "bus.glb",
+  "tris": 34292,
+  "size": [
+   130.766,
+   32.358,
+   31.862
+  ],
+  "min": [
+   -65.383,
+   0,
+   -15.931
+  ],
+  "bytes": 1967368,
+  "rotY": -1.5708,
+  "length": 11,
+  "paint": null
+ },
+ "plants": {
+  "file": "plants.glb",
+  "tris": 162,
+  "size": [
+   34.419,
+   46.85,
+   31.214
+  ],
+  "min": [
+   -17.21,
+   0,
+   -15.607
+  ],
+  "bytes": 204892,
+  "rotY": 0
+ },
+ "b_villa": {
+  "file": "b_villa.glb",
+  "tris": 33698,
+  "size": [
+   27.049,
+   9.786,
+   34.994
+  ],
+  "min": [
+   -13.525,
+   0,
+   -17.497
+  ],
+  "bytes": 1174444
+ },
+ "b_graffiti": {
+  "file": "b_graffiti.glb",
+  "tris": 908,
+  "size": [
+   845.875,
+   206.385,
+   931.438
+  ],
+  "min": [
+   -422.937,
+   0,
+   -465.719
+  ],
+  "bytes": 590452
+ },
+ "b_binbows": {
+  "file": "b_binbows.glb",
+  "tris": 1855,
+  "size": [
+   18.05,
+   10.26,
+   17.55
+  ],
+  "min": [
+   -9.025,
+   0,
+   -8.775
+  ],
+  "bytes": 254680
+ },
+ "b_gas": {
+  "file": "b_gas.glb",
+  "tris": 41225,
+  "size": [
+   300.306,
+   30.115,
+   100.933
+  ],
+  "min": [
+   -150.153,
+   0,
+   -50.467
+  ],
+  "bytes": 3369472
+ },
+ "b_newyork": {
+  "file": "b_newyork.glb",
+  "tris": 5142,
+  "size": [
+   10.338,
+   5.297,
+   22.059
+  ],
+  "min": [
+   -5.169,
+   0,
+   -11.03
+  ],
+  "bytes": 825728
+ },
+ "b_autumn": {
+  "file": "b_autumn.glb",
+  "tris": 7991,
+  "size": [
+   50.27,
+   18.695,
+   50.433
+  ],
+  "min": [
+   -25.135,
+   0,
+   -25.217
+  ],
+  "bytes": 523628
+ },
+ "carla": {
+  "file": "carla.glb",
+  "tris": 19988,
+  "size": [
+   119.693,
+   173.067,
+   35.016
+  ],
+  "min": [
+   -59.593,
+   -0.016,
+   -13.309
+  ],
+  "bytes": 1040288
+ },
+ "dress": {
+  "file": "dress.glb",
+  "tris": 19939,
+  "size": [
+   1042.907,
+   1594.558,
+   1078.797
+  ],
+  "min": [
+   -521.587,
+   0.08,
+   -539.399
+  ],
+  "bytes": 425396
+ },
+ "headphones": {
+  "file": "headphones.glb",
+  "tris": 8068,
+  "size": [
+   23.344,
+   19.978,
+   8.448
+  ],
+  "min": [
+   -11.677,
+   0,
+   -4.216
+  ],
+  "bytes": 651552
+ },
+ "bust": {
+  "file": "bust.glb",
+  "tris": 15000,
+  "size": [
+   0.338,
+   0.486,
+   0.318
+  ],
+  "min": [
+   -0.169,
+   0,
+   -0.159
+  ],
+  "bytes": 472284
+ },
+ "diorama": {
+  "file": "diorama.glb",
+  "tris": 30066,
+  "size": [
+   5.844,
+   2.568,
+   3.263
+  ],
+  "min": [
+   -2.918,
+   0.117,
+   -1.687
+  ],
+  "bytes": 3139036
+ }
+}
